@@ -1,5 +1,7 @@
 # FHT-Specification
 
+[![Published FHT 1.0 specification DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24385024.svg)](https://doi.org/10.5281/zenodo.24385024)
+
 FHT (FAIR Header Transcriptome) is a FAIR metadata header for reference
 transcriptome FASTA files. It records who asserted the metadata, when, for which
 taxon, how the transcript set was constructed and how to verify the exact file
